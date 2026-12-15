@@ -4,7 +4,7 @@ title: "From the Nelson River to PSCAD and RTDS: Manitoba’s Power-System Simul
 lang: en
 seo_title: "History of PSCAD and RTDS: Manitoba Hydro, EMTDC and Real-Time Simulation | Dehu Zou"
 description: "A technical history of Manitoba Hydro, Dennis Woodford, EMTDC/PSCAD, the Manitoba HVDC Research Centre, RTDS Technologies, the University of Manitoba, real-time EMT simulation, and the commercialization path from utility engineering problems to global simulation products."
-updated: "2026-09-16"
+updated: "2026-12-15"
 ---
 
 <!-- BLOG-TOPIC-START -->
@@ -30,7 +30,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica N
 
 # From the Nelson River to PSCAD and RTDS: Manitoba’s Power-System Simulation Story
 
-<div class="article-meta" style="margin:-4px 0 24px;color:#667085;font-size:.9rem;display:flex;gap:8px 18px;flex-wrap:wrap;"><span>Author: Dehu Zou</span><span>Updated: 2026-09-16</span></div>
+<div class="article-meta" style="margin:-4px 0 24px;color:#667085;font-size:.9rem;display:flex;gap:8px 18px;flex-wrap:wrap;"><span>Author: Dehu Zou</span><span>Updated: 2026-12-15</span></div>
 > How did a modest-sized electric utility in the middle of Canada help give rise to two world-class power-system simulation platforms? The story did not begin with a grand entrepreneurship plan. It began with a sequence of engineering problems that could not be avoided.
 
 The development of PSCAD and the RTDS Simulator around Manitoba Hydro is a rare end-to-end example in the power industry: **internal engineering problems drove joint research; research was tested against real systems; prototypes became products; and products eventually reached a global market**. The history is therefore useful not only as a technology story, but also as a case study in industrial innovation and R&D management.
@@ -511,17 +511,23 @@ Hydroelectric utilities are also exposed to hydrology. Manitoba Hydro's 2021–2
 
 The distinction is one of business scale and risk type. A highly valuable simulation company cannot make a capital-intensive public utility immune to drought, storms, and major infrastructure decisions.
 
-### 20. PSCAD remained inside the provincial utility group
+### 20. PSCAD: from the provincial utility group toward Siemens
 
 During the same period, PSCAD followed a different organizational path. When Manitoba Hydro reorganized MHI in 2021, the business being gradually wound down was MHIUS international consulting. Manitoba Hydro's announcement explicitly said that MHI would continue as a subsidiary and that its technology-solutions lines would continue to operate and be marketed under the Manitoba Hydro International banner. PSCAD therefore remained inside the provincially owned utility group rather than following RTDS into an independent-company sale.
 
 In July 2024, the Province of Manitoba announced the restart of MHI's international consulting business and a process to rebuild the full scope of its operations, including technical and advisory services and international training. By March 2026 PSCAD was still publishing official material for version 5.1.0 and associated technical training. The 2021 contraction did not remove PSCAD from the market; it was an adjustment in the parent's business boundary followed by a later expansion.
 
-By 2026, however, that continued public-sector ownership had become less settled. At the opening of Manitoba's Public Utilities Board hearings on July 27, Manitoba Hydro CEO Allan Danroth publicly discussed PSCAD's asset value. News reports in August, citing his testimony, said global energy companies had made "serious" offers to buy the grid-modelling software, in the **hundreds of millions of Canadian dollars**; CBC's report identified the software explicitly as PSCAD. An acquisition offer is not a completed divestiture. As of this article's September 2026 update, no public announcement reviewed here shows that control of PSCAD has transferred, and PSCAD/MHI's public sites still present PSCAD as an MHI product and business. The more precise conclusion is that Manitoba Hydro has publicly put PSCAD's potential transaction value on the table, while whether it will be sold, through what structure, and at what final valuation remain unresolved in the public record.
+In 2026, that organizational path took a new turn. On July 27, Manitoba Hydro CEO Allan Danroth discussed PSCAD's asset value during hearings before Manitoba's Public Utilities Board. August news reports cited his testimony about serious purchase offers from global energy companies worth hundreds of millions of Canadian dollars; CBC explicitly identified the software as PSCAD. [63] At that point, neither the buyer nor the transaction structure was known publicly.
 
-The Winnipeg technology ecosystem therefore produced two long-term organizational outcomes. RTDS operated independently for twenty-eight years before joining AMETEK, a listed industrial-technology group. PSCAD remained within Manitoba Hydro's wholly owned subsidiary structure. The former gained the platform of a larger instrumentation, sales, and capital organization; the latter retained its organizational link to the provincial utility and MHI's technology business.
+On December 9, announcements from Manitoba Hydro and Siemens provided the answer. MHI had signed an agreement with Siemens for a transaction valued at **C$665 million**. Siemens would take over the PSCAD operations and team, while MHI would retain ownership of the intellectual property and grant Siemens an exclusive long-term licence. [65][66] The provincial government's announcement also described the licensing arrangement as a long-term lease. [67] As of this article's December 15 update, the agreement had been signed, but the transaction remained subject to customary closing conditions and was expected to close in the first half of 2027.
 
-The contrast makes the question of organizational fit concrete. Different products can require different capital, distribution, governance, support, and R&D arrangements at different stages. The useful test is whether the chosen structure continues to support technical development, customers, and a clear allocation of responsibility and return.
+There is an important distinction here. The buyer is to take over a business with an established market, customers, and development team, together with long-term rights to develop and commercialize the technology. The seller does not have to relinquish ownership of the intellectual property itself. A product, its people, its intellectual property, and the rights to operate its business need not all be transferred in the same way.
+
+Nor does Winnipeg thereby lose PSCAD. Under the announced arrangements, Siemens will establish its global electromagnetic transient simulation R&D hub in Winnipeg. Manitoba Hydro says the agreement will not result in job losses and plans to reinvest the proceeds in renewing and modernizing its electricity system. [65][66] Resources originally committed to solving the problems of that grid, after decades of research and commercialization, may now return to the same grid in another form.
+
+Why Siemens? Its existing grid software provides a clear technical context for the transaction. PSS/E (now Gridscale X PSS E) has long been used for power flow, short-circuit, and electromechanical transient stability analysis; PSCAD allows engineers to examine electromagnetic transients, power-electronic switching, and associated control behaviour in greater detail. As renewable generation, VSC-HVDC, and large power-electronic loads enter the grid, questions once investigated separately with different simulation tools increasingly need to be considered together. Siemens explains the acquisition in terms of its electrical digital twin portfolio and states its intention to preserve PSCAD's interoperability with third-party tools. [66]
+
+Putting two tools in the same company's portfolio, however, is not the same as connecting their solvers. How models at different time scales are related, how parameters and initial conditions are transferred, and how results are checked against one another remain engineering questions. The business transaction is easier to describe than the solutions to those questions.
 
 ### 21. RTDS changed owners
 
@@ -545,17 +551,20 @@ AMETEK publicly described the strategic logic in terms of grid modernization, re
 
 From a technology-history perspective, the acquisition closes a circle. RTDS was created to help engineers understand HVDC systems and their protection and controls. When it was acquired, the buyer still valued the need to validate increasingly complex grids—only the range of devices and applications had become much broader.
 
-### 22. After the sale: commercialization success and continuing responsibility
+### 22. Two commercialization paths and continuing responsibility
 
-RTDS operated independently for more than two decades between its 1994 incorporation and the 2022 acquisition. If one starts from the earlier real-time digital simulation research, the technical history is longer still.
+RTDS operated independently for more than two decades between its 1994 incorporation and the 2022 acquisition. PSCAD followed another path within the provincial utility group, reaching an agreement for Siemens to take over its operations only in 2026.
 
-The transaction can certainly be viewed as a commercialization success. A tool developed initially because an institution needed a better and less expensive research capability became a global industrial product valuable enough to attract a large strategic acquirer.
+AMETEK paid C$325 million for RTDS; the announced Siemens–MHI transaction is valued at C$665 million, roughly twice the earlier amount in nominal terms. But the transactions took place four years apart and involve different rights. In the RTDS transaction, MHI's former royalty entitlement was converted into equity and disposed of. Under the PSCAD agreement, MHI retains intellectual-property ownership while granting Siemens exclusive long-term rights to develop and commercialize the technology. The former transaction has closed; the latter is still awaiting closing. The figures illustrate the value created through commercialization, but they cannot directly measure the relative value of the two technologies.
+
+Both transactions can certainly be viewed as milestones in commercialization. Tools originally developed to address internal engineering needs became global businesses for which industrial groups were willing to pay substantial amounts. The organizational routes to that point, however, were different.
 
 This history is useful as a comparison case, not as a contract template for another jurisdiction. Intellectual-property rules, employee invention law, public funding conditions, the allocation of continuing R&D contributions, and corporate governance differ across countries and institutions. The transferable lesson is more general: when a product is still small, the relationships among contributors should be structured in a way that can survive growth, changes in control, and decades of further development.
 
-The entrepreneurial history itself ends here.
+The entrepreneurial history reaches a provisional stopping point here.
 
-A simulation technology that grew beside the Nelson River project passed through prototype, testing, customers, commercialization, and global markets before becoming part of another industrial group. Water still flows in northern Manitoba and electricity still moves south. But the tools developed to understand that grid have travelled much farther.
+Two simulation tools grew out of the problems posed by the Nelson River project, passed through prototypes, testing, customers, and global markets, and have now reached different organizational milestones involving major international industrial groups. Water still flows in northern Manitoba and electricity still moves south. But the tools developed to understand that grid have travelled much farther.
+
 
 ---
 
@@ -599,7 +608,7 @@ In the early stage, when work depends on shared facilities and people from multi
 
 An organizational arrangement can be judged by whether the technology continues to improve, users continue to receive support, and risk and reward remain clearly allocated. A change of corporate name does not answer those questions by itself.
 
-The company sale is one organizational transition in a longer technical history.
+A company sale, or an agreement to transfer operations and license the underlying technology, is an organizational transition in a longer technical history.
 
 It is a story about how, beside a very large physical power project, another kind of capability emerged—one that could travel much farther than the transmission line itself. It is also a story about how a group of engineers moved from “only we know how to do this” toward “people who have never met us can perform the task reliably.”
 
@@ -735,4 +744,10 @@ But Manitoba's engineering history has already become part of that engineer's wo
 
 [63] *Winnipeg Free Press*; CBC News (republished by Yahoo News). **Reporting on potential purchase offers for PSCAD**. August 28, 2026. Both reports cite Manitoba Hydro CEO Allan Danroth's July 27, 2026 testimony before Manitoba's Public Utilities Board. The *Winnipeg Free Press* reported that global energy companies had made serious offers in the hundreds of millions of dollars for the grid-modelling software; the CBC report identified the software explicitly as PSCAD. These sources establish the existence of acquisition offers and a possible divestiture, not a completed transaction. https://www.winnipegfreepress.com/business/2026/08/28/hydro-ceo-leaving-job-two-years-after-appointment; https://malaysia.news.yahoo.com/allan-danroth-ceo-manitoba-hydro-154716063.html.
 
-[64] PSCAD / Manitoba Hydro International. **About Us; PSCAD product pages**. Official pages accessed in September 2026 continued to describe PSCAD as a Manitoba Hydro International software-development, engineering, and product business; used here to check the post-offer public ownership/operating status. https://www.pscad.com/about-us; https://www.mhi.ca/products/pscad.
+[64] PSCAD / Manitoba Hydro International. **About Us; PSCAD product pages**. Official pages accessed in September 2026 continued to describe PSCAD as a Manitoba Hydro International software-development, engineering, and product business; used here to document the operating status in September 2026, before the definitive agreement was announced. https://www.pscad.com/about-us; https://www.mhi.ca/products/pscad.
+
+[65] Manitoba Hydro. **Manitoba Hydro announces Siemens to acquire PSCAD operations from Manitoba Hydro International**. December 9, 2026. https://www.hydro.mb.ca/news/2026/12/manitoba-hydro-announces-siemens-to-acquire-pscad-operations-from-mhi/.
+
+[66] Siemens AG. **Siemens and Manitoba Hydro take the electrical digital twin to the next level**. December 9, 2026. https://press.siemens.com/global/en/pressrelease/siemens-and-manitoba-hydro-take-electrical-digital-twin-next-level.
+
+[67] Province of Manitoba. **Manitoba Government Announces Made-In-Manitoba Partnership to Help Lower Hydro Bills**. December 9, 2026. https://news.gov.mb.ca/news/print%2Cindex.html?item=76397&posted=2026-12-09.
