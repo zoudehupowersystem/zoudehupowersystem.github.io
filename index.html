@@ -902,13 +902,17 @@
     }
   
     /* Email and community entries */
-    .contact-channels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: stretch; }
+    .contact-channels { display: grid; grid-template-columns: minmax(0, .85fr) repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
     .contact-channels .qr { min-width: 0; }
     .contact-channels .qr img { display: block; width: min(100%, 270px); height: auto; margin: 0 auto; }
     .contact-channels .scan-open { display: block; }
     .contact-channel-title { margin: 0 0 10px; font-size: 15px; }
-    .contact-email-address { margin: 0; overflow-wrap: anywhere; }
-    .contact-profile-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 10px; }
+    .contact-channels .contact-email { padding: 14px; text-align: left; }
+    .contact-link-list { display: grid; gap: 0; margin: 0; }
+    .contact-link-list > div { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 8px; padding: 9px 0; }
+    .contact-link-list > div + div { border-top: 1px solid var(--border); }
+    .contact-link-list dt { font-size: 13px; color: var(--muted); }
+    .contact-link-list dd { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
     @media (max-width: 760px) { .contact-channels { grid-template-columns: minmax(0, 1fr); } }
   </style>
 </head>
@@ -1110,8 +1114,12 @@
           <div class="section-note">欢迎围绕电力系统建模与仿真、数值算法、高性能计算、工业软件研发及开源项目开展学术与工程技术交流。</div>
           <div class="contact-channels">
             <div class="qr contact-email">
-              <h3 class="contact-channel-title">邮箱</h3>
-              <p class="contact-email-address"><a href="mailto:zoupaper@163.com">zoupaper@163.com</a></p>
+              <h3 class="contact-channel-title">联系方式</h3>
+              <dl class="contact-link-list">
+                <div><dt>邮箱</dt><dd><a href="mailto:zoupaper@163.com">zoupaper@163.com</a></dd></div>
+                <div><dt>GitHub</dt><dd><a href="https://github.com/zoudehupowersystem" target="_blank" rel="me noopener noreferrer">zoudehupowersystem</a></dd></div>
+                <div><dt>ORCID</dt><dd><a href="https://orcid.org/0000-0002-3359-0145" target="_blank" rel="me noopener noreferrer">0000-0002-3359-0145</a></dd></div>
+              </dl>
             </div>
             <div class="qr" aria-label="微信公众号二维码">
               <h3 class="contact-channel-title">微信公众号：深入理解电力系统</h3>
@@ -1125,10 +1133,6 @@
                   </a>
                   <div class="fine" style="margin-top: 10px;">付费加入后，可获取我分享的电力系统资料和联系方式，也可直接向我提问，由我本人答疑。</div>
                 </div>
-          </div>
-          <div class="fine contact-profile-links">
-            <a href="https://orcid.org/0000-0002-3359-0145" target="_blank" rel="me noopener noreferrer">ORCID: 0000-0002-3359-0145</a>
-            <a href="https://github.com/zoudehupowersystem" target="_blank" rel="me noopener noreferrer">GitHub: zoudehupowersystem</a>
           </div>
         </div>
 
